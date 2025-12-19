@@ -1,0 +1,85 @@
+{
+  "appointments": [
+    {
+      "id": "1",
+      "patientName": "John Doe",
+      "doctorName": "Dr. Smith",
+      "date": "2023-10-25",
+      "time": "10:00",
+      "type": "Consultation",
+      "status": "Confirmed"
+    },
+    {
+      "id": "2",
+      "patientName": "Jane Smith",
+      "doctorName": "Dr. Johnson",
+      "date": "2023-10-26",
+      "time": "14:30",
+      "type": "Checkup",
+      "status": "Pending"
+    },
+    {
+      "id": "b47b",
+      "patientName": "Test Patient10:00",
+      "doctorName": "Dr. Smith",
+      "date": "2023-12-25",
+      "time": "10:00",
+      "type": "Consultation",
+      "status": "Cancelled"
+    },
+    {
+      "id": "a324",
+      "patientName": "Emily Davis",
+      "doctorName": "Dr. Brown",
+      "date": "2024-12-25",
+      "time": "11:00",
+      "type": "Consultation",
+      "status": "Confirmed"
+    },
+    {
+      "id": "147f",
+      "patientName": "Vishnu Vardhan",
+      "doctorName": "Dr. Johnson",
+      "date": "2025-12-02",
+      "time": "09:51",
+      "type": "Follow-up",
+      "status": "Confirmed"
+    },
+    {
+      "id": "5d62",
+      "patientName": "Priyanka ",
+      "doctorName": "Dr. Johnson",
+      "date": "2025-12-02",
+      "time": "01:02",
+      "type": "Follow-up",
+      "status": "Confirmed"
+    },
+    {
+      "id": "491b",
+      "patientName": "Manogna ",
+      "doctorName": "Dr. Smith",
+      "date": "0026-12-22",
+      "time": "14:03",
+      "type": "Emergency",
+      "status": "Confirmed"
+    },
+    {
+      "id": "a598",
+      "patientName": "Sunny",
+      "doctorName": "Dr. Brown",
+      "date": "2025-12-03",
+      "time": "03:03",
+      "type": "Checkup",
+      "status": "Confirmed"
+    },
+    {
+      "id": "c317",
+      "patientName": "yanks",
+      "doctorName": "Dr. Smith",
+      "date": "2025-12-04",
+      "time": "13:00",
+      "type": "Checkup",
+      "status": "Confirmed"
+    }
+  ]
+}
